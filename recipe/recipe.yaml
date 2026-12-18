@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "7.0"
+  version: "7.1"
 
 package:
   name: zope.filerepresentation
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/z/zope.filerepresentation/zope_filerepresentation-${{ version }}.tar.gz
-  sha256: 58604043795f98e37908912d53c7f582b42fc248314c31fab7df010cd3e889f4
+  sha256: 003ca4b9d4c5d82aee13f07e4e710972e33e7dcdefdbbed99ad498411d488803
 
 build:
   number: 0
